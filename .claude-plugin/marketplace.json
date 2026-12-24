@@ -1,0 +1,14 @@
+{
+  "name": "memoriant-architecture-review-skill",
+  "description": "Structured architecture reviews with an evidence log.",
+  "owner": {
+    "name": "Nathan Maine"
+  },
+  "plugins": [
+    {
+      "name": "memoriant-architecture-review-skill",
+      "version": "1.0.0",
+      "source": "./"
+    }
+  ]
+}

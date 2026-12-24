@@ -30,14 +30,18 @@ Built on the methodology of [`NathanMaine/architectural-design-review-agent`](ht
 
 ### Claude Code
 
-```bash
-claude mcp add memoriant-architecture-review-skill
+Inside Claude Code:
+
+```
+/plugin marketplace add NathanMaine/memoriant-architecture-review-skill
+/plugin install memoriant-architecture-review-skill@memoriant-architecture-review-skill
 ```
 
-Or clone locally:
+Or clone and load it for one session:
 
 ```bash
-git clone https://github.com/NathanMaine/memoriant-architecture-review-skill ~/.claude/plugins/memoriant-architecture-review-skill
+git clone https://github.com/NathanMaine/memoriant-architecture-review-skill
+claude --plugin-dir ./memoriant-architecture-review-skill
 ```
 
 ### Codex CLI
@@ -108,6 +112,7 @@ Plain Markdown or free-form prose is also accepted.
 ```
 memoriant-architecture-review-skill/
 ├── .claude-plugin/
+│   ├── marketplace.json                 # Marketplace entry used by /plugin
 │   └── plugin.json                      # Plugin manifest
 ├── skills/
 │   └── architecture-review/
@@ -125,11 +130,10 @@ memoriant-architecture-review-skill/
 
 ## Environment Variables
 
+The review is written by the model of the coding assistant you run it in; the plugin has no model or endpoint settings of its own.
+
 | Variable | Default | Description |
 |----------|---------|-------------|
-| `LLM_API_KEY` | *(empty — stub mode)* | API key for the LLM provider |
-| `LLM_BASE_URL` | `https://api.openai.com/v1` | Base URL for the OpenAI-compatible API |
-| `LLM_MODEL` | `gpt-4o-mini` | Model identifier |
 | `REVIEWER_ID` | `anonymous` | Identity recorded in the evidence log |
 | `EVIDENCE_LOG_PATH` | `logs/evidence.jsonl` | Evidence log location |
 

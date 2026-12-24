@@ -79,5 +79,5 @@ key_risks:
 ## Integration Notes
 
 - Compatible with Claude Code, Codex CLI, and any agent runtime that supports Markdown-based agent definitions.
-- Uses an OpenAI-compatible LLM endpoint. Set `LLM_API_KEY`, `LLM_BASE_URL`, and `LLM_MODEL` environment variables for a specific provider. Defaults to stub mode (no API key required) for testing.
+- The review is written by the model of the host assistant. The plugin has no model or endpoint settings and needs no API key of its own.
 - Evidence log is append-only JSONL — safe for CI pipelines and audit trails.

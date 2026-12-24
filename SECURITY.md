@@ -8,24 +8,23 @@
 
 ## Scope
 
-`memoriant-architecture-review-skill` is a Claude Code plugin that reads architecture brief files and writes review JSON files and JSONL evidence records. It contains no executable server code, no authentication logic, and no credential handling beyond optional LLM API key environment variables.
+`memoriant-architecture-review-skill` is a Claude Code plugin that reads architecture brief files and writes review JSON files and JSONL evidence records. It contains no executable server code, no authentication logic, and no credential handling.
 
 ## What This Plugin Does
 
 - Reads architecture brief YAML files from the local filesystem.
 - Generates structured review documents (JSON and Markdown).
 - Appends evidence records to a local JSONL file.
-- Optionally calls an OpenAI-compatible LLM API using a key provided by the user via environment variable.
 
 It does **not**:
-- Store or transmit architecture briefs or review content to any third party beyond the user-configured LLM endpoint.
-- Require any credentials beyond an optional LLM API key (which the user configures).
+- Send briefs or review content anywhere itself. They are processed by the model provider of the coding assistant you use, under that provider's terms.
+- Require any credentials of its own.
 - Execute code from the reviewed architecture.
-- Make network requests other than to the user-configured LLM endpoint.
+- Make network requests of its own.
 
 ## Credential Handling
 
-The plugin reads `LLM_API_KEY` from the environment if provided. This key is used solely to authenticate requests to the user-specified LLM endpoint. It is never logged, stored in files, or transmitted elsewhere.
+The plugin reads no API keys or other credentials.
 
 ## Reporting a Vulnerability
 

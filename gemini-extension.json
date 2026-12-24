@@ -32,7 +32,7 @@
     }
   ],
   "install": {
-    "claude_code": "claude mcp add memoriant-architecture-review-skill",
+    "claude_code": "claude plugin marketplace add NathanMaine/memoriant-architecture-review-skill && claude plugin install memoriant-architecture-review-skill@memoriant-architecture-review-skill",
     "codex": "codex install NathanMaine/memoriant-architecture-review-skill",
     "gemini": "gemini extension install NathanMaine/memoriant-architecture-review-skill"
   }
