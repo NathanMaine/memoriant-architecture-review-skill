@@ -10,6 +10,20 @@ Built on the methodology of [`NathanMaine/architectural-design-review-agent`](ht
 
 ---
 
+<!-- current-status:start -->
+## Current status
+
+Last update applied: 2026-12-27.
+
+**Changed in this update**
+
+- Updated `.gitignore`.
+
+**Checked**
+
+- On macOS: 4 tests pass.
+<!-- current-status:end -->
+
 ## What It Does
 
 1. Loads an architecture brief from a YAML file or inline text.
